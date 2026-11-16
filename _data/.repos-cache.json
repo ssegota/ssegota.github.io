@@ -18,6 +18,15 @@
   "fork": false
  },
  {
+  "name": "adip-senzori",
+  "url": "https://github.com/ssegota/adip-senzori",
+  "description": "ADIP Senzori - Android aplikacija za mjerenje akceleracije, svjetla i infrazvuka (Astronomsko društvo Istra Pula)",
+  "language": "Kotlin",
+  "topics": [],
+  "stars": 0,
+  "fork": false
+ },
+ {
   "name": "adip-web",
   "url": "https://github.com/ssegota/adip-web",
   "description": "",
