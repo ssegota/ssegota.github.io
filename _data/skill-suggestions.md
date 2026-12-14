@@ -1,6 +1,6 @@
 # Terms not yet in the taxonomy
 
-Generated 2026-12-07 from 99 paper titles and 51 repositories. Anything here worth keeping should be added to `_data/skills.yml` by hand.
+Generated 2026-12-14 from 99 paper titles and 52 repositories. Anything here worth keeping should be added to `_data/skills.yml` by hand.
 
 - `learning` &mdash; 13
 - `machine` &mdash; 13
@@ -22,6 +22,7 @@ Generated 2026-12-07 from 99 paper titles and 51 repositories. Anything here wor
 - `plant` &mdash; 6
 - `power plant` &mdash; 6
 - `programming symbolic` &mdash; 6
+- `adip` &mdash; 5
 - `bladder cancer` &mdash; 5
 - `convolutional neural` &mdash; 5
 - `development` &mdash; 5
@@ -41,4 +42,3 @@ Generated 2026-12-07 from 99 paper titles and 51 repositories. Anything here wor
 - `csv` &mdash; 4
 - `engineering` &mdash; 4
 - `fipu` &mdash; 4
-- `intelligence algorithms` &mdash; 4

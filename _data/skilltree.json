@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "sources": {
   "papers": 99,
-  "repos": 51,
+  "repos": 52,
   "citations": 1723,
   "h_index": 21
  },
@@ -1608,9 +1608,9 @@
      "name": "Python",
      "note": "",
      "level": 4,
-     "score": 46.0,
+     "score": 48.0,
      "papers": 0,
-     "repos": 23,
+     "repos": 24,
      "citations": 0,
      "signals": [
       "python"
@@ -1643,6 +1643,12 @@
         "description": ""
        },
        {
+        "name": "adip-shorts",
+        "url": "https://github.com/ssegota/adip-shorts",
+        "language": "Python",
+        "description": "Raspored YouTube Shortsa za @ADIP1973 (Astronomsko društvo Istra Pula)"
+       },
+       {
         "name": "Application-of-Artifical-Intelligence-Exercises",
         "url": "https://github.com/ssegota/Application-of-Artifical-Intelligence-Exercises",
         "language": "Python",
@@ -1659,12 +1665,6 @@
         "url": "https://github.com/ssegota/Automated-correlation-filtering",
         "language": "Python",
         "description": ""
-       },
-       {
-        "name": "CNN_Bench",
-        "url": "https://github.com/ssegota/CNN_Bench",
-        "language": "Python",
-        "description": "A simpler benchmark tool for CNN performance"
        }
       ]
      }
