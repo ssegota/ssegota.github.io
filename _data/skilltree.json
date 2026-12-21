@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-21",
  "sources": {
   "papers": 99,
   "repos": 52,
@@ -1680,10 +1680,10 @@
      "citations": 0,
      "signals": [
       "javascript",
+      "html",
       "react",
       "vite",
       "amplify",
-      "php",
       "typescript"
      ],
      "evidence": {
@@ -1692,7 +1692,7 @@
        {
         "name": "adip-web",
         "url": "https://github.com/ssegota/adip-web",
-        "language": "PHP",
+        "language": "HTML",
         "description": ""
        },
        {
