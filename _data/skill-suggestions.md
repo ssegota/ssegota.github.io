@@ -1,6 +1,6 @@
 # Terms not yet in the taxonomy
 
-Generated 2026-12-21 from 99 paper titles and 52 repositories. Anything here worth keeping should be added to `_data/skills.yml` by hand.
+Generated 2026-12-28 from 99 paper titles and 52 repositories. Anything here worth keeping should be added to `_data/skills.yml` by hand.
 
 - `learning` &mdash; 13
 - `machine` &mdash; 13
